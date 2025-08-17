@@ -1,0 +1,44 @@
+{
+  "name": "rk-cake-shop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "RK Cake Shop - A dynamic online platform offering a seamless cake ordering experience with features like product browsing, customization, easy checkout, and a user-friendly interface.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@headlessui/react": "^1.7.18",
+    "@heroicons/react": "^2.1.1",
+    "framer-motion": "^11.0.3",
+    "lucide-react": "^0.344.0",
+    "next": "14.2.5",
+    "react": "^18",
+    "react-dom": "^18"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.5",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  },
+  "keywords": [
+    "cake-shop",
+    "ecommerce",
+    "nextjs",
+    "react",
+    "typescript",
+    "tailwindcss",
+    "cake-ordering",
+    "custom-cakes",
+    "bakery"
+  ],
+  "author": "RK Cake Shop Team",
+  "license": "MIT"
+}
