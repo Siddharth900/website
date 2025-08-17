@@ -21,8 +21,8 @@ import generateFeed from './config/hooks/generateFeed'
 // Allows generation of RSS feed
 import generateOgImages from './config/hooks/generateOgImages'
 
-const title = 'Tachiyomi'
-const description = 'Discover and read manga, webtoons, comics, and more – easier than ever on your Android device.'
+const title = 'RK Cake Shop'
+const description = 'Fresh, high-quality cakes delivered right to your doorstep. Browse our collection, customize your perfect cake, and enjoy seamless ordering for special occasions and everyday treats.'
 
 const env = loadEnv('', process.cwd())
 const hostname: string = env.VITE_HOSTNAME || 'http://localhost:4173'

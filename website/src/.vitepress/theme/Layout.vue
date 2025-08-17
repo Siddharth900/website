@@ -2,6 +2,7 @@
 import { useData } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
 import { nextTick, provide } from 'vue'
+import ShoppingCart from './components/ShoppingCart.vue'
 
 const { isDark } = useData()
 
@@ -43,6 +44,7 @@ provide('toggle-appearance', async ({ clientX: x, clientY: y }: MouseEvent) => {
 
 <template>
   <DefaultTheme.Layout />
+  <ShoppingCart />
 </template>
 
 <style lang="stylus">
