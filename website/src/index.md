@@ -3,34 +3,37 @@ title: Home
 layout: home
 
 hero:
-  name: Tachiyomi
-  text: Full-featured reader
-  tagline: Discover and read manga, webtoons, comics, and more – easier than ever on your Android device.
+  name: RK Cake Shop
+  text: Fresh Cakes, Delivered
+  tagline: Experience the perfect blend of taste and artistry. Browse our collection, customize your dream cake, and enjoy fresh, high-quality cakes delivered right to your doorstep.
   image:
-    alt: Tachiyomi Library Tab Dark
-    light: /home/phone.light.webp
-    dark: /home/phone.dark.webp
+    alt: RK Cake Shop - Beautiful Custom Cakes
+    light: /hero/cake-hero-light.webp
+    dark: /hero/cake-hero-dark.webp
   actions:
     - theme: brand
-      text: Get started
-      link: /docs/guides/getting-started
+      text: Browse Cakes
+      link: /cakes/
+    - theme: alt
+      text: Custom Orders
+      link: /customize/
 
-customMetaTitle: Tachiyomi
+customMetaTitle: RK Cake Shop - Fresh Cakes Delivered
 
 features:
-  - title: Tracking
-    details: Automatically keep track of your series with MyAnimeList, AniList, Kitsu, and more.
-    icon: <svg height="24" width="24" viewBox="0 -960 960 960" fill="var(--vp-c-green-2)" xmlns="http://www.w3.org/2000/svg"><path d="M160-160v-80h110l-16-14q-52-46-73-105t-21-119q0-111 66.5-197.5T400-790v84q-72 26-116 88.5T240-478q0 45 17 87.5t53 78.5l10 10v-98h80v240H160Zm400-10v-84q72-26 116-88.5T720-482q0-45-17-87.5T650-648l-10-10v98h-80v-240h240v80H690l16 14q49 49 71.5 106.5T800-482q0 111-66.5 197.5T560-170Z"/></svg>
-    link: /docs/guides/tracking
-    linkText: Setup tracking
-  - title: Extensions
-    details: Bring your own content from a variety of sources.
-    icon: <svg height="24" width="24" viewBox="0 -960 960 960" fill="var(--vp-c-yellow-2)" xmlns="http://www.w3.org/2000/svg"><path d="M352-120H200q-33 0-56.5-23.5T120-200v-152q48 0 84-30.5t36-77.5q0-47-36-77.5T120-568v-152q0-33 23.5-56.5T200-800h160q0-42 29-71t71-29q42 0 71 29t29 71h160q33 0 56.5 23.5T800-720v160q42 0 71 29t29 71q0 42-29 71t-71 29v160q0 33-23.5 56.5T720-120H568q0-50-31.5-85T460-240q-45 0-76.5 35T352-120Zm-152-80h85q24-66 77-93t98-27q45 0 98 27t77 93h85v-240h80q8 0 14-6t6-14q0-8-6-14t-14-6h-80v-240H480v-80q0-8-6-14t-14-6q-8 0-14 6t-6 14v80H200v88q54 20 87 67t33 105q0 57-33 104t-87 68v88Zm310-310Z"/></svg>
-    link: /extensions/
-    linkText: Find extensions
-  - title: Customization
-    details: Make it yours with multiple reading modes, custom color filters, and many other settings.
-    icon: <svg height="24" width="24" viewBox="0 -960 960 960" fill="var(--vp-c-indigo-2)" xmlns="http://www.w3.org/2000/svg"><path d="M440-120v-240h80v80h320v80H520v80h-80Zm-320-80v-80h240v80H120Zm160-160v-80H120v-80h160v-80h80v240h-80Zm160-80v-80h400v80H440Zm160-160v-240h80v80h160v80H680v80h-80Zm-480-80v-80h400v80H120Z"/></svg>
-    link: /docs/guides/getting-started
-    linkText: Get started
+  - title: Wide Selection
+    details: From classic birthday cakes to elegant wedding cakes, browse our extensive collection of freshly made treats for every occasion.
+    icon: <svg height="24" width="24" viewBox="0 -960 960 960" fill="var(--vp-c-pink-2)" xmlns="http://www.w3.org/2000/svg"><path d="M160-120q-33 0-56.5-23.5T80-200v-440q0-33 23.5-56.5T160-720h80v-160h480v160h80q33 0 56.5 23.5T880-640v440q0 33-23.5 56.5T800-120H160Zm80-600h480v-80H240v80Zm-80 520h640v-440H160v440Zm320-320q50 0 85-35t35-85h-80q0 17-11.5 28.5T480-640q-17 0-28.5-11.5T440-680h-80q0 50 35 85t85 35Zm0 160q50 0 85-35t35-85h-80q0 17-11.5 28.5T480-480q-17 0-28.5-11.5T440-520h-80q0 50 35 85t85 35ZM160-200v-440 440Z"/></svg>
+    link: /cakes/
+    linkText: View Collection
+  - title: Full Customization
+    details: Make it uniquely yours! Choose flavors, sizes, decorations, and personalize every detail to create the perfect cake for your special moment.
+    icon: <svg height="24" width="24" viewBox="0 -960 960 960" fill="var(--vp-c-purple-2)" xmlns="http://www.w3.org/2000/svg"><path d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm-40-82v-78q-33 0-56.5-23.5T360-320v-40L168-552q-3 18-5.5 36t-2.5 36q0 121 79.5 212T440-162Zm276-102q20-22 36-47.5t26.5-53q10.5-27.5 16-56.5t5.5-59q0-98-54.5-179T600-776v16q0 33-23.5 56.5T520-680h-80v80q0 17-11.5 28.5T400-560h-80v80h240q17 0 28.5 11.5T600-440v120h40q26 0 47 15.5t29 40.5Z"/></svg>
+    link: /customize/
+    linkText: Start Customizing
+  - title: Easy Ordering
+    details: Simple, secure checkout process with multiple payment options and flexible delivery scheduling to fit your timeline perfectly.
+    icon: <svg height="24" width="24" viewBox="0 -960 960 960" fill="var(--vp-c-green-2)" xmlns="http://www.w3.org/2000/svg"><path d="M280-80q-33 0-56.5-23.5T200-160q0-33 23.5-56.5T280-240q33 0 56.5 23.5T360-160q0 33-23.5 56.5T280-80Zm400 0q-33 0-56.5-23.5T600-160q0-33 23.5-56.5T680-240q33 0 56.5 23.5T760-160q0 33-23.5 56.5T680-80ZM246-720l96 200h280l110-200H246Zm-38-80h590q23 0 35 20.5t1 41.5L692-482q-11 20-29.5 31T622-440H324l-44 80h480v80H280q-45 0-68-39.5t-2-78.5l54-98-144-304H40v-80h130l38 80Zm134 280h280-280Z"/></svg>
+    link: /checkout/
+    linkText: How It Works
 ---
